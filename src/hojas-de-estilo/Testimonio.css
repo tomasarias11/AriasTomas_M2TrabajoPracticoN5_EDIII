@@ -1,0 +1,38 @@
+/* Testimonio.css */
+.testimonio-contenedor {
+  display: flex;
+  gap: 18px;
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.testimonio-foto {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f2f2f2;
+}
+
+.contenedor-texto-testimonio {
+  flex: 1;
+}
+
+.nombre-pais {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.cargo-empresa {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #666;
+}
+
+.texto-testimonio {
+  font-size: 15px;
+  color: #333;
+  line-height: 1.4;
+}
